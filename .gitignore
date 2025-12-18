@@ -1,0 +1,11 @@
+# Application properties (if contains sensitive data)
+# src/main/resources/application.properties
+
+# Node modules (for frontend)
+node_modules/
+
+# Database files
+*.db
+*.sqlite
+
+
